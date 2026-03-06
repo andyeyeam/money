@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+transactions.parquet
+imported_files.json
+.streamlit/
